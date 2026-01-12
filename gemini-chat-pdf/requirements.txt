@@ -4,4 +4,4 @@ langchain-chroma==0.1.0
 langchain-google-genai==1.0.3
 langchain-community==0.0.38
 pypdf==4.2.0
-pycryptodome==3.20.0
+pycryptodome==3.23.0
